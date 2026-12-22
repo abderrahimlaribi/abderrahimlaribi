@@ -1,14 +1,16 @@
+```html
+<!--
 <br clear="both">
+-->
 
-<img align="right" height="100%" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGtmeHJncGRxMm1nb3Nyd3R4NWt4NTRkMmZvZ3BwNWFzNDdiZHIzdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NWo8rBjqkKnq0bpTCP/giphy.gif"  />
+<img align="right" height="100%" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGtmeHJncGRxMm1nb3Nyd3R4NWt4NTRkMmZvZ3BwNWFzNDdiZHIzdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NWo8rBjqkKnq0bpTCP/giphy.gif" />
 
+<!--
 
+###
 
 ###
 
-
-
-###
 <div style="margin-top: 40px;"></div>
 
 <p align="left">
@@ -39,8 +41,8 @@
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
 </p>
 
-
 ###
+
 <div align="left">
   <a href="https://laribiabderrahim.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" height="40" alt="Portfolio website" />
@@ -65,7 +67,7 @@
 
 ###
 
-
-
 ![My GitHub Space Shooter Game](game.gif)
 
+--> 
+```
